@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-01",
+  "bundled_pct": 28.0,
+  "burn_pct": 0.0,
+  "chain": "Solana",
+  "dev_team_pct": 35.0,
+  "flags": [
+    {
+      "id": "top10_over_70pct",
+      "reason": "Top 10 holders own over 70% of supply \u2014 a few wallets can dump the float together",
+      "weight": 30
+    },
+    {
+      "id": "top1_over_15pct",
+      "reason": "Single largest wallet holds over 15% of supply",
+      "weight": 20
+    },
+    {
+      "id": "dev_over_20pct",
+      "reason": "Dev and team wallets hold over 20% of supply",
+      "weight": 20
+    },
+    {
+      "id": "bundled_over_15pct",
+      "reason": "Bundled sniper wallets hold over 15% of supply \u2014 one seller wearing many wallets",
+      "weight": 15
+    },
+    {
+      "id": "holders_under_100",
+      "reason": "Under 100 holders \u2014 too thin for one wallet not to move the price",
+      "weight": 15
+    },
+    {
+      "id": "many_whales",
+      "reason": "Over 15 wallets each hold more than 1% of supply",
+      "weight": 10
+    }
+  ],
+  "green_flags": [],
+  "hard_blockers": [
+    {
+      "id": "single_wallet_dominance",
+      "reason": "Single wallet holds over 25% of supply \u2014 one seller can crash the price alone"
+    },
+    {
+      "id": "team_controls_supply",
+      "reason": "Dev and team wallets hold over 30% of supply \u2014 the team controls the float"
+    },
+    {
+      "id": "sniper_bundle",
+      "reason": "Bundled sniper wallets hold over 25% of supply \u2014 one group controls a quarter of the token"
+    }
+  ],
+  "holder_count": 64,
+  "holders_over_1pct": 22,
+  "lp_pct": 12.0,
+  "risk_score": 100,
+  "skill": "holder-distribution-checker",
+  "token": "DUMPCOIN",
+  "top10_pct_excl_lp": 82.0,
+  "top1_pct_excl_lp": 31.0,
+  "total_supply": 1000000000.0,
+  "verdict": "DO NOT BUY",
+  "verdict_meaning": "Hard blocker \u2014 one wallet or group controls too much supply",
+  "version": "1.0.0"
+}

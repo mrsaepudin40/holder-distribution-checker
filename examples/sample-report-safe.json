@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-01",
+  "bundled_pct": 1.0,
+  "burn_pct": 5.0,
+  "chain": "BSC",
+  "dev_team_pct": 0.0,
+  "flags": [],
+  "green_flags": [
+    {
+      "id": "dispersed_top10",
+      "reason": "Top 10 holders own 25% or less of supply \u2014 well dispersed"
+    },
+    {
+      "id": "small_top1",
+      "reason": "Largest wallet holds 3% or less of supply"
+    },
+    {
+      "id": "no_dev_holdings",
+      "reason": "Dev and team wallets hold nothing"
+    },
+    {
+      "id": "wide_base",
+      "reason": "5,000 holders or more \u2014 a wide base"
+    },
+    {
+      "id": "no_bundle",
+      "reason": "Bundled wallets hold 2% or less of supply"
+    },
+    {
+      "id": "few_whales",
+      "reason": "5 or fewer wallets hold over 1% each"
+    }
+  ],
+  "hard_blockers": [],
+  "holder_count": 12400,
+  "holders_over_1pct": 4,
+  "lp_pct": 35.0,
+  "risk_score": 0,
+  "skill": "holder-distribution-checker",
+  "token": "SAFECOIN",
+  "top10_pct_excl_lp": 22.0,
+  "top1_pct_excl_lp": 2.5,
+  "total_supply": 1000000000.0,
+  "verdict": "SAFE TO BUY",
+  "verdict_meaning": "No red flag found in the supplied facts",
+  "version": "1.0.0"
+}

@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-01",
+  "bundled_pct": 6.0,
+  "burn_pct": 0.0,
+  "chain": "BSC",
+  "dev_team_pct": 8.0,
+  "flags": [
+    {
+      "id": "top10_over_35pct",
+      "reason": "Top 10 holders own over 35% of supply",
+      "weight": 10
+    },
+    {
+      "id": "top1_over_5pct",
+      "reason": "Single largest wallet holds over 5% of supply",
+      "weight": 5
+    },
+    {
+      "id": "dev_over_5pct",
+      "reason": "Dev and team wallets hold over 5% of supply",
+      "weight": 5
+    },
+    {
+      "id": "bundled_over_5pct",
+      "reason": "Bundled sniper wallets hold over 5% of supply",
+      "weight": 5
+    },
+    {
+      "id": "holders_under_1000",
+      "reason": "Under 1,000 holders \u2014 a small base",
+      "weight": 5
+    },
+    {
+      "id": "some_whales",
+      "reason": "Over 10 wallets each hold more than 1% of supply",
+      "weight": 5
+    }
+  ],
+  "green_flags": [],
+  "hard_blockers": [],
+  "holder_count": 950,
+  "holders_over_1pct": 11,
+  "lp_pct": 28.0,
+  "risk_score": 35,
+  "skill": "holder-distribution-checker",
+  "token": "RISKYCOIN",
+  "top10_pct_excl_lp": 48.0,
+  "top1_pct_excl_lp": 8.0,
+  "total_supply": 500000000.0,
+  "verdict": "BUY WITH CARE",
+  "verdict_meaning": "Real concentration risk \u2014 small size only, or wait for the supply to disperse",
+  "version": "1.0.0"
+}
