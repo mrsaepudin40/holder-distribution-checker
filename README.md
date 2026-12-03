@@ -1,5 +1,9 @@
 # Holder Distribution Checker
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3](https://img.shields.io/badge/python-3-blue)](scripts/check.py)
+[![API key: not required](https://img.shields.io/badge/API%20key-not%20required-brightgreen)](reference/holder-rules.md)
+
 Check a token's holder distribution before buying — top-10
 holder share, dev and team wallets, bundled sniper wallets,
 and holder count — scored 0 to 100, with a **SAFE TO BUY**,
